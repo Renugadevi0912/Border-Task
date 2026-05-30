@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Border Tasks</title>
+
+    <style>
+
+    body{
+        font-family:Arial;
+        padding:20px;
+    }
+
+    /* 21. Solid Black Border */
+    .border1{
+        border:2px solid black;
+        padding:20px;
+        width:200px;
+    }
+
+    /* 22. Different Border Styles */
+    .dashed{
+        border:3px dashed red;
+        padding:20px;
+        margin-top:10px;
+    }
+
+    .dotted{
+        border:3px dotted blue;
+        padding:20px;
+        margin-top:10px;
+    }
+
+    .double{
+        border:5px double green;
+        padding:20px;
+        margin-top:10px;
+    }
+
+    /* 23. Circular Profile Image */
+    .profile{
+        width:150px;
+        height:150px;
+        border-radius:50%;
+        border:3px solid black;
+    }
+
+    /* 24. Bottom Border Only */
+    .bottom{
+        border-bottom:4px solid purple;
+        padding:10px;
+        width:200px;
+    }
+
+    /* 25. Thick Border Button */
+    .btn{
+        border:5px solid black;
+        padding:10px 20px;
+        background:white;
+    }
+
+    /* 26. Different Border Colors */
+    .colorborder{
+        border-top:4px solid red;
+        border-right:4px solid blue;
+        border-bottom:4px solid green;
+        border-left:4px solid orange;
+        padding:20px;
+        width:200px;
+    }
+
+    /* 27. Rounded Corner Card */
+    .card{
+        border:2px solid gray;
+        border-radius:15px;
+        padding:20px;
+        width:250px;
+    }
+
+    /* 28. Border Image Gradient */
+    .gradientborder{
+        border:10px solid;
+        border-image:linear-gradient(red,blue) 1;
+        padding:20px;
+        width:200px;
+    }
+
+    /* 29. Transparent Border */
+    .transparent{
+        border:5px solid transparent;
+        background:lightgray;
+        padding:20px;
+        width:200px;
+    }
+
+    /* 30. Hover Border Color */
+    .hoverbox{
+        border:3px solid black;
+        padding:20px;
+        width:200px;
+        transition:0.5s;
+    }
+
+    .hoverbox:hover{
+        border-color:red;
+    }
+
+    </style>
+</head>
+
+<body>
+
+    <h2>21. Solid Black Border</h2>
+    <div class="border1">
+        </div>
+
+    <h2>22. Different Border Styles</h2>
+    <div class="dashed">Dashed Border</div>
+    <div class="dotted">Dotted Border</div>
+    <div class="double">Double Border</div>
+
+    <h2>23. Circular Profile Image</h2>
+    <img src="https://via.placeholder.com/150" class="profile">
+
+    <h2>24. Bottom Border Only</h2>
+    <div class="bottom">
+        </div>
+
+    <h2>25. Thick Border Button</h2>
+    <button class="btn">Click Me</button>
+
+    <h2>26. Different Border Colors on Each Side</h2>
+    <div class="colorborder">
+        </div>
+
+    <h2>27. Rounded Corner Card</h2>
+    <div class="card">
+       </div>
+
+    <h2>28. Border Image Gradient</h2>
+    <div class="gradientborder">
+        </div>
+
+    <h2>29. Transparent Border</h2>
+    <div class="transparent">
+        </div>
+
+    <h2>30. Hover Border Color Change</h2>
+    <div class="hoverbox">
+        Hover Me
+    </div>
+
+</body>
+</html>
